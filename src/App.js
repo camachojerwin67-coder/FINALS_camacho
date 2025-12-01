@@ -60,7 +60,7 @@ function App() {
       price: 24.99,
       quantity: 20,
       description: 'Cheerful yellow daisies to brighten any room',
-      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfBerCXjQpR52YGl8_oPQ4JmDXhJOuWnGu0A&s',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEHGae7MlrHaRuoln-g2oghe504i6IM1XI9g&s',
       specs: '12 stems, Fresh blooms',
       rating: 4.4
     }
